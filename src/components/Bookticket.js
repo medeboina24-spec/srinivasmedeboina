@@ -104,9 +104,10 @@ const Bookticket = () => {
                 <div class="mb-4">
                     <div class="form-group row">
                            <div class="col-sm-5"></div>
-                        <div class="col-sm-2">
-                            <button class="btn btn-success" style={{backgroundColor:"#f5a124ff"}} onClick={savedetails}>SAVE DETAILS</button>
-                        </div>
+                       <button type="button" className="btn btn-success" style={{backgroundColor:"#f5a124ff"}} onClick={savedetails}>
+  SAVE DETAILS
+</button>
+
                            <div class="col-sm-5"></div>
                     </div>
                 </div>
