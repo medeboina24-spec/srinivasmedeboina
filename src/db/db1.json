@@ -1,0 +1,404 @@
+{
+  "details": [
+    {
+      "id": "1",
+      "name": "Srinivas",
+      "age": 25,
+      "gender": "male",
+      "seat": 1,
+      "status": "booked"
+    },
+    {
+      "id": "2",
+      "name": "Lekhya",
+      "age": 25,
+      "gender": "female",
+      "seat": 2,
+      "status": "booked"
+    },
+    {
+      "id": "3",
+      "name": "Ajantha",
+      "age": 24,
+      "gender": "female",
+      "seat": 3,
+      "status": "booked"
+    },
+    {
+      "id": "4",
+      "name": "Pavan",
+      "age": 26,
+      "gender": "male",
+      "seat": 4,
+      "status": "available"
+    },
+    {
+      "id": "5",
+      "name": "Ravi",
+      "age": 30,
+      "gender": "male",
+      "seat": 5,
+      "status": "booked"
+    },
+    {
+      "id": "6",
+      "name": "Kiran",
+      "age": 28,
+      "gender": "male",
+      "seat": 6,
+      "status": "available"
+    },
+    {
+      "id": "7",
+      "name": "Anjali",
+      "age": 22,
+      "gender": "female",
+      "seat": 7,
+      "status": "booked"
+    },
+    {
+      "id": "8",
+      "name": "Meghana",
+      "age": 23,
+      "gender": "female",
+      "seat": 8,
+      "status": "booked"
+    },
+    {
+      "id": "9",
+      "name": "Ramesh",
+      "age": 27,
+      "gender": "male",
+      "seat": 9,
+      "status": "booked"
+    },
+    {
+      "id": "10",
+      "name": "Swathi",
+      "age": 21,
+      "gender": "female",
+      "seat": 10,
+      "status": "available"
+    },
+    {
+      "id": "11",
+      "name": "Vijay",
+      "age": 29,
+      "gender": "male",
+      "seat": 11,
+      "status": "booked"
+    },
+    {
+      "id": "12",
+      "name": "Praveen",
+      "age": 26,
+      "gender": "male",
+      "seat": 12,
+      "status": "booked"
+    },
+    {
+      "id": "13",
+      "name": "Divya",
+      "age": 24,
+      "gender": "female",
+      "seat": 13,
+      "status": "booked"
+    },
+    {
+      "id": "14",
+      "name": "Sunitha",
+      "age": 28,
+      "gender": "female",
+      "seat": 14,
+      "status": "available"
+    },
+    {
+      "id": "15",
+      "name": "Manoj",
+      "age": 25,
+      "gender": "male",
+      "seat": 15,
+      "status": "booked"
+    },
+    {
+      "id": "16",
+      "name": "Charan",
+      "age": 27,
+      "gender": "male",
+      "seat": 16,
+      "status": "available"
+    },
+    {
+      "id": "17",
+      "name": "Bhavana",
+      "age": 23,
+      "gender": "female",
+      "seat": 17,
+      "status": "booked"
+    },
+    {
+      "id": "18",
+      "name": "Rajesh",
+      "age": 30,
+      "gender": "male",
+      "seat": 18,
+      "status": "booked"
+    },
+    {
+      "id": "19",
+      "name": "Mounika",
+      "age": 22,
+      "gender": "female",
+      "seat": 19,
+      "status": "booked"
+    },
+    {
+      "id": "20",
+      "name": "Sandeep",
+      "age": 29,
+      "gender": "male",
+      "seat": 20,
+      "status": "available"
+    },
+    {
+      "id": "21",
+      "name": "Lavanya",
+      "age": 21,
+      "gender": "female",
+      "seat": 21,
+      "status": "booked"
+    },
+    {
+      "id": "22",
+      "name": "Harsha",
+      "age": 24,
+      "gender": "male",
+      "seat": 22,
+      "status": "booked"
+    },
+    {
+      "id": "23",
+      "name": "Tejaswi",
+      "age": 25,
+      "gender": "female",
+      "seat": 23,
+      "status": "available"
+    },
+    {
+      "id": "24",
+      "name": "Karthik",
+      "age": 27,
+      "gender": "male",
+      "seat": 24,
+      "status": "booked"
+    },
+    {
+      "id": "25",
+      "name": "Pooja",
+      "age": 23,
+      "gender": "female",
+      "seat": 25,
+      "status": "booked"
+    },
+    {
+      "id": "26",
+      "name": "Shiva",
+      "age": 28,
+      "gender": "male",
+      "seat": 26,
+      "status": "booked"
+    },
+    {
+      "id": "27",
+      "name": "Anusha",
+      "age": 22,
+      "gender": "female",
+      "seat": 27,
+      "status": "booked"
+    },
+    {
+      "id": "28",
+      "name": "Vamsi",
+      "age": 29,
+      "gender": "male",
+      "seat": 28,
+      "status": "available"
+    },
+    {
+      "id": "29",
+      "name": "Sneha",
+      "age": 24,
+      "gender": "female",
+      "seat": 29,
+      "status": "booked"
+    },
+    {
+      "id": "30",
+      "name": "Ajay",
+      "age": 26,
+      "gender": "male",
+      "seat": 30,
+      "status": "booked"
+    },
+    {
+      "id": "31",
+      "name": "Gayathri",
+      "age": 23,
+      "gender": "female",
+      "seat": 31,
+      "status": "booked"
+    },
+    {
+      "id": "32",
+      "name": "Arjun",
+      "age": 25,
+      "gender": "male",
+      "seat": 32,
+      "status": "booked"
+    },
+    {
+      "id": "33",
+      "name": "Deepthi",
+      "age": 22,
+      "gender": "female",
+      "seat": 33,
+      "status": "available"
+    },
+    {
+      "id": "34",
+      "name": "Mahesh",
+      "age": 28,
+      "gender": "male",
+      "seat": 34,
+      "status": "booked"
+    },
+    {
+      "id": "35",
+      "name": "Keerthi",
+      "age": 21,
+      "gender": "female",
+      "seat": 35,
+      "status": "booked"
+    },
+    {
+      "id": "36",
+      "name": "Vivek",
+      "age": 27,
+      "gender": "male",
+      "seat": 36,
+      "status": "booked"
+    },
+    {
+      "id": "37",
+      "name": "Neha",
+      "age": 24,
+      "gender": "female",
+      "seat": 37,
+      "status": "booked"
+    },
+    {
+      "id": "38",
+      "name": "Rahul",
+      "age": 29,
+      "gender": "male",
+      "seat": 38,
+      "status": "booked"
+    },
+    {
+      "id": "39",
+      "name": "Shruthi",
+      "age": 22,
+      "gender": "female",
+      "seat": 39,
+      "status": "available"
+    },
+    {
+      "id": "40",
+      "name": "Sujith",
+      "age": 30,
+      "gender": "male",
+      "seat": 40,
+      "status": "booked"
+    },
+    {
+      "id": "41",
+      "name": "Radhika",
+      "age": 23,
+      "gender": "female",
+      "seat": 41,
+      "status": "booked"
+    },
+    {
+      "id": "42",
+      "name": "Santosh",
+      "age": 28,
+      "gender": "male",
+      "seat": 42,
+      "status": "available"
+    },
+    {
+      "id": "43",
+      "name": "Varsha",
+      "age": 21,
+      "gender": "female",
+      "seat": 43,
+      "status": "booked"
+    },
+    {
+      "id": "44",
+      "name": "Chaitanya",
+      "age": 27,
+      "gender": "male",
+      "seat": 44,
+      "status": "booked"
+    },
+    {
+      "id": "45",
+      "name": "Sandhya",
+      "age": 25,
+      "gender": "female",
+      "seat": 45,
+      "status": "booked"
+    },
+    {
+      "id": "46",
+      "name": "Abhinav",
+      "age": 26,
+      "gender": "male",
+      "seat": 46,
+      "status": "booked"
+    },
+    {
+      "id": "47",
+      "name": "Harini",
+      "age": 22,
+      "gender": "female",
+      "seat": 47,
+      "status": "booked"
+    },
+    {
+      "id": "48",
+      "name": "Madhav",
+      "age": 29,
+      "gender": "male",
+      "seat": 48,
+      "status": "booked"
+    },
+    {
+      "id": "50",
+      "name": "Rohit",
+      "age": 30,
+      "gender": "male",
+      "seat": 50,
+      "status": "available"
+    },
+    {
+      "id": "51",
+      "name": "raghu",
+      "age": "26",
+      "seat": "55",
+      "gender": "male",
+      "status": "booked"
+    }
+  ]
+}
