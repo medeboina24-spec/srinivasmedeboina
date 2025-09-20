@@ -1,0 +1,105 @@
+{
+  "altlist": [
+    {
+      "id": "AJA1001",
+      "firstname": "M",
+      "lastname": "Srinivas",
+      "email": "s.medeboina24@gmail.com",
+      "password": "123",
+      "confirmpassword": "123"
+    },
+    {
+      "id": "AJA1002",
+      "firstname": "k",
+      "lastname": "pavan",
+      "email": "k.pavan@gmail.com",
+      "password": "159",
+      "confirmpassword": "159"
+    },
+    {
+      "id": "AJA1003",
+      "firstname": "p",
+      "lastname": "raghu",
+      "email": "p.raghu@gmail.com",
+      "password": "789",
+      "confirmpassword": "789"
+    },
+    {
+      "id": "AJA1004",
+      "firstname": "k",
+      "lastname": "avinash",
+      "email": "k.avinash@gmail.com",
+      "password": "147",
+      "confirmpassword": "147"
+    },
+    {
+      "id": "AJA1005",
+      "firstname": "a",
+      "lastname": "Chaithanya",
+      "email": "a.chaithanya@gmail.com",
+      "password": "258",
+      "confirmpassword": "258"
+    },
+    {
+      "id": "AJA1006",
+      "firstname": "p",
+      "lastname": "lekhyasai",
+      "email": "p.lekhyasai@gmail.com",
+      "password": "369",
+      "confirmpassword": "369"
+    },
+    {
+      "id": "AJA1007",
+      "firstname": "r",
+      "lastname": "navaneeth",
+      "email": "r.navaneeth@gmail.com",
+      "password": "159",
+      "confirmpassword": "159"
+    },
+    {
+      "id": "AJA1008",
+      "firstname": "g",
+      "lastname": "rakesh",
+      "email": "g.rakesh@gmail.com",
+      "password": "357",
+      "confirmpssword": "357"
+    },
+    {
+      "id": "AJA1009",
+      "firstname": "jyoti",
+      "lastname": "bisoi",
+      "email": "b.jyoti@gmail.com",
+      "password": "951",
+      "confirmpssword": "951"
+    },
+    {
+      "id": "fdad",
+      "firstname": "",
+      "lastname": "",
+      "email": "",
+      "password": ""
+    },
+    {
+      "id": "AJA1015",
+      "firstname": "k",
+      "lastname": "l",
+      "email": "kl@gmail.com",
+      "password": "963",
+      "confirmpssword": "963"
+    },
+    {
+      "id": "c11d",
+      "firstname": "",
+      "lastname": "",
+      "email": "",
+      "password": ""
+    },
+    {
+      "id": "306d",
+      "firstname": "",
+      "lastname": "",
+      "email": "",
+      "password": ""
+    }
+  ]
+}

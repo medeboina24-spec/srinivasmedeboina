@@ -1,0 +1,88 @@
+{
+  "list": [
+    {
+      "id": "AT1045",
+      "firstname": "M",
+      "lastname": "Srinivas",
+      "email": "s.medeboina24@gmail.com",
+      "password": "143",
+      "confirmpassword": "143"
+    },
+    {
+      "id": "AT1067",
+      "password": "951",
+      "confirmpassword": "951"
+    },
+    {
+      "id": "AT1051",
+      "password": "654",
+      "confirmpassword": "654"
+    },
+    {
+      "id": "AT1064",
+      "password": "456",
+      "confirmpassword": "456"
+    },
+    {
+      "id": "AT1078",
+      "firstname": "a",
+      "lastname": "Chaithanya",
+      "email": "a.chaithanya@gmail.com",
+      "password": "258",
+      "confirmpassword": "258"
+    },
+    {
+      "id": "AT1008",
+      "firstname": "p",
+      "lastname": "lekhyasai",
+      "email": "p.lekhyasai@gmail.com",
+      "password": "369",
+      "confirmpassword": "369"
+    },
+    {
+      "id": "AT1058",
+      "firstname": "r",
+      "lastname": "navaneeth",
+      "email": "r.navaneeth@gmail.com",
+      "password": "159",
+      "confirmpassword": "159"
+    },
+    {
+      "id": "AT1082",
+      "firstname": "g",
+      "lastname": "rakesh",
+      "email": "g.rakesh@gmail.com",
+      "password": "357",
+      "confirmpssword": "357"
+    },
+    {
+      "id": "AJA1058",
+      "firstname": "jyoti",
+      "lastname": "bisoi",
+      "email": "b.jyoti@gmail.com",
+      "password": "951",
+      "confirmpssword": "951"
+    },
+    {
+      "id": "fdad",
+      "firstname": "",
+      "lastname": "",
+      "email": "",
+      "password": ""
+    },
+    {
+      "id": "bbba",
+      "firstname": "",
+      "lastname": "",
+      "email": "",
+      "password": ""
+    },
+    {
+      "id": "dd46",
+      "firstname": "",
+      "lastname": "",
+      "email": "",
+      "password": ""
+    }
+  ]
+}
